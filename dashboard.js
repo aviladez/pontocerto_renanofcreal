@@ -3,8 +3,8 @@
 // ===============================
 import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.42.5/+esm";
 
-const SUPABASE_URL = "https://bjbikfopvjtvcusffrjp.supabase.co";
-const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJqYmlrZm9wdmp0dmN1c2ZmcmpwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjI0NDk1NjEsImV4cCI6MjA3ODAyNTU2MX0.lWD6NrbeqwdB2KhBRUKk5jy822bcWe4ufIhQ58s_2dc";
+const SUPABASE_URL = "https://dtnpsfaadnwtnkkueqab.supabase.co";
+const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImR0bnBzZmFhZG53dG5ra3VlcWFiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjU0NzA3MzQsImV4cCI6MjA4MTA0NjczNH0.tHKuYa2poLUeAQc_LF_1oYSdu-bOkwRrwvJ5B2F5zmE";
 
 export const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
 window.supabase = supabase;
